@@ -1,0 +1,114 @@
+{
+  "version": 2,
+  "original_file": "/Users/yutotakagi/Downloads/05 サクセスモグラーズ編_シーズン1年目.mp3",
+  "file_hash": "a77ef8d3fc145349c09a2509714de090",
+  "instruments": [
+    {
+      "name": "低音弦楽器 (コントラバス等)",
+      "freq_lo": 30,
+      "freq_hi": 150,
+      "stem": "bass",
+      "confidence": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "チェロ / バスーン",
+      "freq_lo": 80,
+      "freq_hi": 500,
+      "stem": "other",
+      "confidence": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "トランペット / サックス",
+      "freq_lo": 200,
+      "freq_hi": 5000,
+      "stem": "other",
+      "confidence": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "ピアノ / ハープ",
+      "freq_lo": 30,
+      "freq_hi": 4500,
+      "stem": "other",
+      "confidence": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "打楽器 (ティンパニ等)",
+      "freq_lo": 40,
+      "freq_hi": 300,
+      "stem": "drums",
+      "confidence": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "ヴァイオリン / オーボエ",
+      "freq_lo": 250,
+      "freq_hi": 3500,
+      "stem": "other",
+      "confidence": 0.89,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "フルート / ピッコロ",
+      "freq_lo": 500,
+      "freq_hi": 8000,
+      "stem": "other",
+      "confidence": 0.83,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "ヴィオラ / ホルン / クラリネット",
+      "freq_lo": 200,
+      "freq_hi": 1200,
+      "stem": "other",
+      "confidence": 0.69,
+      "muted": false,
+      "solo": false
+    },
+    {
+      "name": "シンバル / 金属打楽器",
+      "freq_lo": 3000,
+      "freq_hi": 16000,
+      "stem": "drums",
+      "confidence": 0.34,
+      "muted": false,
+      "solo": false
+    }
+  ],
+  "stem_states": {
+    "vocals": {
+      "volume": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    "bass": {
+      "volume": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    "drums": {
+      "volume": 1.0,
+      "muted": false,
+      "solo": false
+    },
+    "other": {
+      "volume": 1.0,
+      "muted": false,
+      "solo": true
+    }
+  },
+  "eq_settings": [],
+  "speed": 1.0,
+  "loop_a": null,
+  "loop_b": null
+}
